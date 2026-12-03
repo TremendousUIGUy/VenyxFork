@@ -2301,7 +2301,7 @@ do
 				safeCall(options.callback, value)
 
 				options.title = value
-				self:updateDropdown(module, {update = {}})
+				self:updateDropdown(module)
 			end)
 
 			entries = entries + 1
